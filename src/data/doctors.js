@@ -1,0 +1,113 @@
+export const doctors = [
+  {
+    id: 1,
+    name: "Dr. Sarah Johnson",
+    specialization: "Cardiologist",
+    image: "https://images.pexels.com/photos/5327585/pexels-photo-5327585.jpeg?auto=compress&cs=tinysrgb&w=300",
+    availability: "Available Today",
+    status: "available",
+    rating: 4.9,
+    experience: "15 years",
+    education: "MD from Harvard Medical School",
+    about: "Dr. Sarah Johnson is a renowned cardiologist with over 15 years of experience in treating heart conditions. She specializes in preventive cardiology and has helped thousands of patients maintain healthy hearts.",
+    availableSlots: [
+      { date: "2025-01-20", time: "09:00 AM" },
+      { date: "2025-01-20", time: "10:30 AM" },
+      { date: "2025-01-20", time: "02:00 PM" },
+      { date: "2025-01-21", time: "09:00 AM" },
+      { date: "2025-01-21", time: "11:00 AM" },
+      { date: "2025-01-22", time: "10:00 AM" },
+    ]
+  },
+  {
+    id: 2,
+    name: "Dr. Michael Chen",
+    specialization: "Dermatologist",
+    image: "https://images.pexels.com/photos/5327921/pexels-photo-5327921.jpeg?auto=compress&cs=tinysrgb&w=300",
+    availability: "Available Tomorrow",
+    status: "busy",
+    rating: 4.8,
+    experience: "12 years",
+    education: "MD from Stanford University",
+    about: "Dr. Michael Chen is an expert dermatologist specializing in both medical and cosmetic dermatology. He has extensive experience in treating skin conditions and helping patients achieve healthy, glowing skin.",
+    availableSlots: [
+      { date: "2025-01-21", time: "09:30 AM" },
+      { date: "2025-01-21", time: "01:00 PM" },
+      { date: "2025-01-22", time: "10:30 AM" },
+      { date: "2025-01-23", time: "09:00 AM" },
+      { date: "2025-01-23", time: "03:00 PM" },
+    ]
+  },
+  {
+    id: 3,
+    name: "Dr. Emily Rodriguez",
+    specialization: "Pediatrician",
+    image: "https://images.pexels.com/photos/5452293/pexels-photo-5452293.jpeg?auto=compress&cs=tinysrgb&w=300",
+    availability: "Available Today",
+    status: "available",
+    rating: 4.9,
+    experience: "10 years",
+    education: "MD from Johns Hopkins University",
+    about: "Dr. Emily Rodriguez is a compassionate pediatrician who loves working with children and families. She provides comprehensive care for infants, children, and adolescents with a focus on preventive medicine.",
+    availableSlots: [
+      { date: "2025-01-20", time: "08:30 AM" },
+      { date: "2025-01-20", time: "11:00 AM" },
+      { date: "2025-01-20", time: "03:30 PM" },
+      { date: "2025-01-21", time: "09:30 AM" },
+      { date: "2025-01-21", time: "02:30 PM" },
+    ]
+  },
+  {
+    id: 4,
+    name: "Dr. James Wilson",
+    specialization: "Orthopedic Surgeon",
+    image: "https://images.pexels.com/photos/6749778/pexels-photo-6749778.jpeg?auto=compress&cs=tinysrgb&w=300",
+    availability: "Fully Booked",
+    status: "booked",
+    rating: 4.7,
+    experience: "18 years",
+    education: "MD from Mayo Clinic",
+    about: "Dr. James Wilson is a skilled orthopedic surgeon specializing in sports medicine and joint replacement. He has performed over 2000 successful surgeries and helps patients regain mobility and live pain-free lives.",
+    availableSlots: [
+      { date: "2025-01-24", time: "10:00 AM" },
+      { date: "2025-01-25", time: "02:00 PM" },
+      { date: "2025-01-26", time: "09:00 AM" },
+    ]
+  },
+  {
+    id: 5,
+    name: "Dr. Lisa Thompson",
+    specialization: "Neurologist",
+    image: "https://images.pexels.com/photos/5452201/pexels-photo-5452201.jpeg?auto=compress&cs=tinysrgb&w=300",
+    availability: "Available Today",
+    status: "available",
+    rating: 4.8,
+    experience: "14 years",
+    education: "MD from UCLA Medical School",
+    about: "Dr. Lisa Thompson is a dedicated neurologist with expertise in treating disorders of the nervous system. She specializes in headache medicine, epilepsy, and movement disorders.",
+    availableSlots: [
+      { date: "2025-01-20", time: "10:00 AM" },
+      { date: "2025-01-20", time: "01:30 PM" },
+      { date: "2025-01-21", time: "08:30 AM" },
+      { date: "2025-01-21", time: "03:00 PM" },
+      { date: "2025-01-22", time: "09:30 AM" },
+    ]
+  },
+  {
+    id: 6,
+    name: "Dr. Robert Kumar",
+    specialization: "General Physician",
+    image: "https://images.pexels.com/photos/5722164/pexels-photo-5722164.jpeg?auto=compress&cs=tinysrgb&w=300",
+    availability: "On Leave",
+    status: "unavailable",
+    rating: 4.6,
+    experience: "20 years",
+    education: "MD from Harvard Medical School",
+    about: "Dr. Robert Kumar is an experienced general physician providing comprehensive primary care services. He focuses on preventive medicine and managing chronic conditions with a holistic approach.",
+    availableSlots: [
+      { date: "2025-01-27", time: "09:00 AM" },
+      { date: "2025-01-27", time: "11:30 AM" },
+      { date: "2025-01-28", time: "10:00 AM" },
+    ]
+  }
+];
