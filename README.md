@@ -225,9 +225,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 For any questions or suggestions, please feel free to reach out:
 
-- **Email**: developer@healthcare-booking.com
-- **GitHub**: [Your GitHub Profile]
-- **LinkedIn**: [Your LinkedIn Profile]
+- **Email**: rasheedmohammad200202@gmail.com
+- **GitHub**: https://github.com/RasheedMohammad17
+- **LinkedIn**: https://www.linkedin.com/in/rasheedmohammad/
 
 ---
 
